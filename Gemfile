@@ -4,7 +4,7 @@ ruby "~> 3.2"
 
 gem "rails", "~> 8.1.1"
 gem "propshaft"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.6"
 gem "puma", ">= 6.0"
 gem "redis", "~> 5.0"
 gem "sidekiq", "~> 7.2"
